@@ -3,7 +3,6 @@
 ### Full Stack Developer | React.js | TypeScript | Node.js | Flutter
 
 📍 Bengaluru, Karnataka, India  
-💼 Open to opportunities with a **15-day notice period**
 
 I’m a Full Stack Developer who builds production-ready web and mobile applications across the frontend, backend, database, and deployment layers.
 
